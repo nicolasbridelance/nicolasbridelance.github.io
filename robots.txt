@@ -1,0 +1,6 @@
+# Crawlers read robots.txt only at the root of a host, which is why this repository exists:
+# the project sites (github.io/<repo>/) cannot publish one themselves.
+User-agent: *
+Allow: /
+
+Sitemap: https://nicolasbridelance.github.io/md2nativedocx/sitemap.xml
